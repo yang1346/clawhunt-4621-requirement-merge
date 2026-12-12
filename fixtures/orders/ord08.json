@@ -1,0 +1,208 @@
+{
+  "order_id": "ORD-4621-08",
+  "customer": "Northwind PCB",
+  "sources": [
+    {
+      "file": "ord08_altium.frag.json",
+      "kind": "altium"
+    },
+    {
+      "file": "ord08_cad.frag.json",
+      "kind": "cad"
+    },
+    {
+      "file": "ord08_email.frag.json",
+      "kind": "email"
+    },
+    {
+      "file": "ord08_pdf.frag.json",
+      "kind": "pdf"
+    }
+  ],
+  "entries": [
+    {
+      "item_key": "board_thickness",
+      "raw_value": "1.6mm",
+      "source": {
+        "file": "ord08_cad.frag.json",
+        "location": "DWG R12 · 尺寸标注栏",
+        "quote": "板厚=1.6mm（图纸标注）",
+        "source_type": "cad",
+        "coordinates": "X=2.5mm,Y=3.8mm"
+      }
+    },
+    {
+      "item_key": "silk_color",
+      "raw_value": "白色",
+      "source": {
+        "file": "ord08_cad.frag.json",
+        "location": "DWG R12 · 尺寸标注栏",
+        "quote": "字符颜色=白色（图纸标注）",
+        "source_type": "cad",
+        "coordinates": "X=28.5mm,Y=4.3mm"
+      }
+    },
+    {
+      "item_key": "copper_thickness",
+      "raw_value": "1 OZ",
+      "source": {
+        "file": "ord08_pdf.frag.json",
+        "location": "p3 · 技术要求表 第3行",
+        "quote": "铜厚：1 OZ",
+        "source_type": "pdf"
+      }
+    },
+    {
+      "item_key": "surface_finish",
+      "raw_value": "HASL",
+      "source": {
+        "file": "ord08_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "表面处理: HASL",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "surface_finish",
+      "raw_value": "有铅喷锡",
+      "source": {
+        "file": "ord08_pdf.frag.json",
+        "location": "p3 · 技术要求表 第3行",
+        "quote": "表面处理：有铅喷锡",
+        "source_type": "pdf"
+      }
+    },
+    {
+      "item_key": "tolerance",
+      "raw_value": "±0.1mm",
+      "source": {
+        "file": "ord08_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "公差: ±0.1mm",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "copper_thickness",
+      "raw_value": "34.5 µm",
+      "source": {
+        "file": "ord08_cad.frag.json",
+        "location": "DWG R12 · 尺寸标注栏",
+        "quote": "铜厚=34.5 µm（图纸标注）",
+        "source_type": "cad",
+        "coordinates": "X=19.3mm,Y=24.5mm"
+      }
+    },
+    {
+      "item_key": "material",
+      "raw_value": "FR-4",
+      "source": {
+        "file": "ord08_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "板材: FR-4",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "layer_count",
+      "raw_value": "4L",
+      "source": {
+        "file": "ord08_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "层数: 4L",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "board_thickness",
+      "raw_value": "板厚2毫米",
+      "source": {
+        "file": "ord08_cad.frag.json",
+        "location": "DWG R12 · 尺寸标注栏",
+        "quote": "板厚=板厚2毫米（图纸标注）",
+        "source_type": "cad",
+        "coordinates": "X=17.8mm,Y=29.6mm"
+      }
+    },
+    {
+      "item_key": "solder_mask_color",
+      "raw_value": "绿色",
+      "source": {
+        "file": "ord08_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "阻焊颜色: 绿色",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "board_thickness",
+      "raw_value": "1.6mm",
+      "source": {
+        "file": "ord08_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "板厚: 1.6mm",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "silk_color",
+      "raw_value": "白色",
+      "source": {
+        "file": "ord08_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "字符颜色: 白色",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "material",
+      "raw_value": "环氧玻纤FR4",
+      "source": {
+        "file": "ord08_email.frag.json",
+        "location": "第1封 第3段",
+        "quote": "另外板材环氧玻纤FR4，麻烦确认",
+        "source_type": "email"
+      }
+    },
+    {
+      "item_key": "board_thickness",
+      "raw_value": "1.6",
+      "source": {
+        "file": "ord08_pdf.frag.json",
+        "location": "p3 · 技术要求表 第3行",
+        "quote": "板厚：1.6",
+        "source_type": "pdf"
+      }
+    },
+    {
+      "item_key": "copper_thickness",
+      "raw_value": "1oz",
+      "source": {
+        "file": "ord08_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "铜厚: 1oz",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "solder_mask_color",
+      "raw_value": "green",
+      "source": {
+        "file": "ord08_pdf.frag.json",
+        "location": "p3 · 技术要求表 第3行",
+        "quote": "阻焊颜色：green",
+        "source_type": "pdf"
+      }
+    },
+    {
+      "item_key": "layer_count",
+      "raw_value": "6 层",
+      "source": {
+        "file": "ord08_email.frag.json",
+        "location": "第3封 第2段",
+        "quote": "另外层数6 层，麻烦确认",
+        "source_type": "email"
+      }
+    }
+  ]
+}

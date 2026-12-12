@@ -1,0 +1,84 @@
+# 标准结果（人工编写）— ORD-4621-01
+# 本文件由人根据 fixtures/orders/ 下的输入条目写定，不由被测代码生成。
+# value 为期望的归一化取值（冲突行为 null）；min_sources 为该行必须引用的不同出处数。
+order_id: ORD-4621-01
+customer: Acme Circuits
+source_count: 5
+requirements:
+  - item_key: layer_count
+    item: 层数
+    value: null
+    status: needs_review
+    conflict: true
+    kind: repeated
+    min_sources: 3
+    candidates:
+      - "4 层"
+      - "6 层"
+  - item_key: board_thickness
+    item: 板厚
+    value: null
+    status: needs_review
+    conflict: true
+    kind: handwritten
+    min_sources: 3
+    candidates:
+      - "1.6 mm"
+      - "2 mm"
+  - item_key: copper_thickness
+    item: 铜厚
+    value: "2 oz"
+    status: confirmed
+    conflict: false
+    min_sources: 3
+    overridden_by: email
+    overrides: ["2oz"]
+  - item_key: material
+    item: 板材
+    value: "FR-4 环氧玻纤"
+    status: confirmed
+    conflict: false
+    min_sources: 1
+  - item_key: surface_finish
+    item: 表面处理
+    value: null
+    status: needs_review
+    conflict: true
+    kind: email
+    min_sources: 3
+    candidates:
+      - "化学沉金"
+      - "喷锡（有铅）"
+  - item_key: silk_color
+    item: 字符颜色
+    value: "白色"
+    status: confirmed
+    conflict: false
+    min_sources: 2
+  - item_key: impedance
+    item: 阻抗
+    value: "50 Ω"
+    status: confirmed
+    conflict: false
+    min_sources: 3
+  - item_key: acceptance_standard
+    item: 验收标准
+    value: "IPC-A-600 Class 2"
+    status: confirmed
+    conflict: false
+    min_sources: 1
+missing:
+  - item_key: solder_mask_color
+    item: 阻焊颜色
+  - item_key: tolerance
+    item: 公差
+conflicts:
+  - item_key: surface_finish
+    kind: email
+  - item_key: board_thickness
+    kind: handwritten
+  - item_key: layer_count
+    kind: repeated
+omissions:
+  - item_key: solder_mask_color
+  - item_key: tolerance

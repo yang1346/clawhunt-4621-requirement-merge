@@ -1,0 +1,197 @@
+{
+  "order_id": "ORD-4621-19",
+  "customer": "Acme Circuits",
+  "sources": [
+    {
+      "file": "ord19_altium.frag.json",
+      "kind": "altium"
+    },
+    {
+      "file": "ord19_cad.frag.json",
+      "kind": "cad"
+    },
+    {
+      "file": "ord19_email.frag.json",
+      "kind": "email"
+    },
+    {
+      "file": "ord19_pdf.frag.json",
+      "kind": "pdf"
+    }
+  ],
+  "entries": [
+    {
+      "item_key": "solder_mask_color",
+      "raw_value": "绿色",
+      "source": {
+        "file": "ord19_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "阻焊颜色: 绿色",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "surface_finish",
+      "raw_value": "HASL",
+      "source": {
+        "file": "ord19_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "表面处理: HASL",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "material",
+      "raw_value": "环氧玻纤FR4",
+      "source": {
+        "file": "ord19_cad.frag.json",
+        "location": "DWG R12 · 尺寸标注栏",
+        "quote": "板材=环氧玻纤FR4（图纸标注）",
+        "source_type": "cad",
+        "coordinates": "X=5.2mm,Y=40.3mm"
+      }
+    },
+    {
+      "item_key": "solder_mask_color",
+      "raw_value": "绿色阻焊",
+      "source": {
+        "file": "ord19_cad.frag.json",
+        "location": "DWG R12 · 尺寸标注栏",
+        "quote": "阻焊颜色=绿色阻焊（图纸标注）",
+        "source_type": "cad",
+        "coordinates": "X=31.5mm,Y=3.4mm"
+      }
+    },
+    {
+      "item_key": "layer_count",
+      "raw_value": "4layer",
+      "source": {
+        "file": "ord19_cad.frag.json",
+        "location": "DWG R12 · 尺寸标注栏",
+        "quote": "层数=4layer（图纸标注）",
+        "source_type": "cad",
+        "coordinates": "X=15.7mm,Y=36.5mm"
+      }
+    },
+    {
+      "item_key": "material",
+      "raw_value": "FR-4",
+      "source": {
+        "file": "ord19_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "板材: FR-4",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "copper_thickness",
+      "raw_value": "1oz",
+      "source": {
+        "file": "ord19_email.frag.json",
+        "location": "第1封 第4段",
+        "quote": "另外铜厚1oz，麻烦确认",
+        "source_type": "email"
+      }
+    },
+    {
+      "item_key": "impedance",
+      "raw_value": "50Ω",
+      "source": {
+        "file": "ord19_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "阻抗: 50Ω",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "surface_finish",
+      "raw_value": "喷锡",
+      "source": {
+        "file": "ord19_pdf.frag.json",
+        "location": "p3 · 技术要求表 第3行",
+        "quote": "表面处理：喷锡",
+        "source_type": "pdf"
+      }
+    },
+    {
+      "item_key": "impedance",
+      "raw_value": "50 ohm",
+      "source": {
+        "file": "ord19_pdf.frag.json",
+        "location": "p3 · 技术要求表 第3行",
+        "quote": "阻抗：50 ohm",
+        "source_type": "pdf"
+      }
+    },
+    {
+      "item_key": "layer_count",
+      "raw_value": "4L",
+      "source": {
+        "file": "ord19_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "层数: 4L",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "special_process",
+      "raw_value": "沉头孔加工",
+      "source": {
+        "file": "ord19_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "特殊工艺: 沉头孔加工",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "acceptance_standard",
+      "raw_value": "IPC-A-600 Class 2",
+      "source": {
+        "file": "ord19_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "验收标准: IPC-A-600 Class 2",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "copper_thickness",
+      "raw_value": "1oz",
+      "source": {
+        "file": "ord19_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "铜厚: 1oz",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "board_thickness",
+      "raw_value": "1.6mm",
+      "source": {
+        "file": "ord19_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "板厚: 1.6mm",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "board_thickness",
+      "raw_value": "板厚2毫米",
+      "source": {
+        "file": "ord19_pdf.frag.json",
+        "location": "p3 · 技术要求表 第3行",
+        "quote": "板厚：板厚2毫米",
+        "source_type": "pdf"
+      }
+    },
+    {
+      "item_key": "material",
+      "raw_value": "环氧玻纤FR4",
+      "source": {
+        "file": "ord19_pdf.frag.json",
+        "location": "p3 · 技术要求表 第3行",
+        "quote": "板材：环氧玻纤FR4",
+        "source_type": "pdf"
+      }
+    }
+  ]
+}

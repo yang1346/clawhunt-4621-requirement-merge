@@ -1,0 +1,187 @@
+{
+  "order_id": "ORD-4621-11",
+  "customer": "Acme Circuits",
+  "sources": [
+    {
+      "file": "ord11_altium.frag.json",
+      "kind": "altium"
+    },
+    {
+      "file": "ord11_cad.frag.json",
+      "kind": "cad"
+    },
+    {
+      "file": "ord11_email.frag.json",
+      "kind": "email"
+    },
+    {
+      "file": "ord11_pdf.frag.json",
+      "kind": "pdf"
+    }
+  ],
+  "entries": [
+    {
+      "item_key": "layer_count",
+      "raw_value": "4L",
+      "source": {
+        "file": "ord11_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "层数: 4L",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "layer_count",
+      "raw_value": "Layers: 4",
+      "source": {
+        "file": "ord11_email.frag.json",
+        "location": "第1封 第4段",
+        "quote": "另外层数Layers: 4，麻烦确认",
+        "source_type": "email"
+      }
+    },
+    {
+      "item_key": "layer_count",
+      "raw_value": "4layer",
+      "source": {
+        "file": "ord11_cad.frag.json",
+        "location": "DWG R12 · 尺寸标注栏",
+        "quote": "层数=4layer（图纸标注）",
+        "source_type": "cad",
+        "coordinates": "X=14.0mm,Y=19.5mm"
+      }
+    },
+    {
+      "item_key": "solder_mask_color",
+      "raw_value": "绿色",
+      "source": {
+        "file": "ord11_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "阻焊颜色: 绿色",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "silk_color",
+      "raw_value": "白色",
+      "source": {
+        "file": "ord11_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "字符颜色: 白色",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "silk_color",
+      "raw_value": "黑",
+      "source": {
+        "file": "ord11_email.frag.json",
+        "location": "第1封 第4段",
+        "quote": "另外字符颜色黑，麻烦确认",
+        "source_type": "email"
+      }
+    },
+    {
+      "item_key": "surface_finish",
+      "raw_value": "HASL",
+      "source": {
+        "file": "ord11_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "表面处理: HASL",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "special_process",
+      "raw_value": "沉头孔加工",
+      "source": {
+        "file": "ord11_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "特殊工艺: 沉头孔加工",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "tolerance",
+      "raw_value": "+/-0.1",
+      "source": {
+        "file": "ord11_cad.frag.json",
+        "location": "DWG R12 · 尺寸标注栏",
+        "quote": "公差=+/-0.1（图纸标注）",
+        "source_type": "cad",
+        "coordinates": "X=15.8mm,Y=41.9mm"
+      }
+    },
+    {
+      "item_key": "board_thickness",
+      "raw_value": "1.6mm",
+      "source": {
+        "file": "ord11_pdf.frag.json",
+        "location": "p3 · 技术要求表 第3行",
+        "quote": "板厚：1.6mm",
+        "source_type": "pdf"
+      }
+    },
+    {
+      "item_key": "material",
+      "raw_value": "FR-4",
+      "source": {
+        "file": "ord11_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "板材: FR-4",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "tolerance",
+      "raw_value": "±0.1mm",
+      "source": {
+        "file": "ord11_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "公差: ±0.1mm",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "tolerance",
+      "raw_value": "+/-0.1",
+      "source": {
+        "file": "ord11_pdf.frag.json",
+        "location": "p3 · 技术要求表 第3行",
+        "quote": "公差：+/-0.1",
+        "source_type": "pdf"
+      }
+    },
+    {
+      "item_key": "board_thickness",
+      "raw_value": "1.6mm",
+      "source": {
+        "file": "ord11_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "板厚: 1.6mm",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "surface_finish",
+      "raw_value": "喷锡",
+      "source": {
+        "file": "ord11_cad.frag.json",
+        "location": "DWG R12 · 尺寸标注栏",
+        "quote": "表面处理=喷锡（图纸标注）",
+        "source_type": "cad",
+        "coordinates": "X=36.0mm,Y=13.6mm"
+      }
+    },
+    {
+      "item_key": "material",
+      "raw_value": "FR-4",
+      "source": {
+        "file": "ord11_pdf.frag.json",
+        "location": "p3 · 技术要求表 第3行",
+        "quote": "板材：FR-4",
+        "source_type": "pdf"
+      }
+    }
+  ]
+}

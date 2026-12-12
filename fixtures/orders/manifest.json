@@ -1,0 +1,633 @@
+{
+  "schema": "pcb_requirement_merge.planted_corpus/1",
+  "seed": 4621,
+  "generator": "tools/make_orders.py",
+  "orders": 20,
+  "total_conflicts": 41,
+  "total_omissions": 21,
+  "total_overrides": 8,
+  "min_sources": 4,
+  "orders_with_defects": 20,
+  "kinds": [
+    "contradiction",
+    "email",
+    "handwritten",
+    "repeated"
+  ],
+  "per_order": [
+    {
+      "order_id": "ORD-4621-01",
+      "sources": [
+        "ord01_altium.frag.json",
+        "ord01_cad.frag.json",
+        "ord01_email.frag.json",
+        "ord01_handwriting.frag.json",
+        "ord01_pdf.frag.json"
+      ],
+      "source_count": 5,
+      "entry_count": 20,
+      "conflicts": [
+        {
+          "item_key": "surface_finish",
+          "kind": "email"
+        },
+        {
+          "item_key": "board_thickness",
+          "kind": "handwritten"
+        },
+        {
+          "item_key": "layer_count",
+          "kind": "repeated"
+        }
+      ],
+      "omissions": [
+        "solder_mask_color",
+        "tolerance"
+      ],
+      "overrides": [
+        {
+          "item_key": "copper_thickness",
+          "superseded": "ord01_altium.frag.json",
+          "value_raw": "2oz"
+        }
+      ],
+      "conflict_count": 3,
+      "omission_count": 2,
+      "defect_count": 5
+    },
+    {
+      "order_id": "ORD-4621-02",
+      "sources": [
+        "ord02_altium.frag.json",
+        "ord02_cad.frag.json",
+        "ord02_email.frag.json",
+        "ord02_handwriting.frag.json",
+        "ord02_pdf.frag.json"
+      ],
+      "source_count": 5,
+      "entry_count": 21,
+      "conflicts": [
+        {
+          "item_key": "board_thickness",
+          "kind": "contradiction"
+        },
+        {
+          "item_key": "solder_mask_color",
+          "kind": "handwritten"
+        },
+        {
+          "item_key": "copper_thickness",
+          "kind": "repeated"
+        }
+      ],
+      "omissions": [
+        "tolerance"
+      ],
+      "overrides": [
+        {
+          "item_key": "material",
+          "superseded": "ord02_altium.frag.json",
+          "value_raw": "高Tg170"
+        },
+        {
+          "item_key": "surface_finish",
+          "superseded": "ord02_altium.frag.json",
+          "value_raw": "化学沉金"
+        }
+      ],
+      "conflict_count": 3,
+      "omission_count": 1,
+      "defect_count": 4
+    },
+    {
+      "order_id": "ORD-4621-03",
+      "sources": [
+        "ord03_altium.frag.json",
+        "ord03_cad.frag.json",
+        "ord03_email.frag.json",
+        "ord03_pdf.frag.json"
+      ],
+      "source_count": 4,
+      "entry_count": 21,
+      "conflicts": [
+        {
+          "item_key": "copper_thickness",
+          "kind": "email"
+        },
+        {
+          "item_key": "impedance",
+          "kind": "contradiction"
+        },
+        {
+          "item_key": "material",
+          "kind": "repeated"
+        }
+      ],
+      "omissions": [],
+      "overrides": [
+        {
+          "item_key": "board_thickness",
+          "superseded": "ord03_altium.frag.json",
+          "value_raw": "2 mm"
+        }
+      ],
+      "conflict_count": 3,
+      "omission_count": 0,
+      "defect_count": 3
+    },
+    {
+      "order_id": "ORD-4621-04",
+      "sources": [
+        "ord04_altium.frag.json",
+        "ord04_cad.frag.json",
+        "ord04_email.frag.json",
+        "ord04_handwriting.frag.json",
+        "ord04_pdf.frag.json"
+      ],
+      "source_count": 5,
+      "entry_count": 18,
+      "conflicts": [
+        {
+          "item_key": "layer_count",
+          "kind": "email"
+        },
+        {
+          "item_key": "silk_color",
+          "kind": "handwritten"
+        },
+        {
+          "item_key": "tolerance",
+          "kind": "contradiction"
+        }
+      ],
+      "omissions": [
+        "solder_mask_color"
+      ],
+      "overrides": [],
+      "conflict_count": 3,
+      "omission_count": 1,
+      "defect_count": 4
+    },
+    {
+      "order_id": "ORD-4621-05",
+      "sources": [
+        "ord05_altium.frag.json",
+        "ord05_cad.frag.json",
+        "ord05_email.frag.json",
+        "ord05_handwriting.frag.json",
+        "ord05_pdf.frag.json"
+      ],
+      "source_count": 5,
+      "entry_count": 20,
+      "conflicts": [
+        {
+          "item_key": "material",
+          "kind": "contradiction"
+        },
+        {
+          "item_key": "surface_finish",
+          "kind": "repeated"
+        },
+        {
+          "item_key": "impedance",
+          "kind": "handwritten"
+        }
+      ],
+      "omissions": [
+        "solder_mask_color",
+        "tolerance"
+      ],
+      "overrides": [
+        {
+          "item_key": "copper_thickness",
+          "superseded": "ord05_altium.frag.json",
+          "value_raw": "2oz"
+        }
+      ],
+      "conflict_count": 3,
+      "omission_count": 2,
+      "defect_count": 5
+    },
+    {
+      "order_id": "ORD-4621-06",
+      "sources": [
+        "ord06_altium.frag.json",
+        "ord06_cad.frag.json",
+        "ord06_email.frag.json",
+        "ord06_pdf.frag.json"
+      ],
+      "source_count": 4,
+      "entry_count": 20,
+      "conflicts": [
+        {
+          "item_key": "silk_color",
+          "kind": "email"
+        },
+        {
+          "item_key": "board_thickness",
+          "kind": "repeated"
+        },
+        {
+          "item_key": "solder_mask_color",
+          "kind": "contradiction"
+        }
+      ],
+      "omissions": [],
+      "overrides": [
+        {
+          "item_key": "material",
+          "superseded": "ord06_altium.frag.json",
+          "value_raw": "高Tg170"
+        },
+        {
+          "item_key": "surface_finish",
+          "superseded": "ord06_altium.frag.json",
+          "value_raw": "沉金"
+        }
+      ],
+      "conflict_count": 3,
+      "omission_count": 0,
+      "defect_count": 3
+    },
+    {
+      "order_id": "ORD-4621-07",
+      "sources": [
+        "ord07_altium.frag.json",
+        "ord07_cad.frag.json",
+        "ord07_email.frag.json",
+        "ord07_handwriting.frag.json",
+        "ord07_pdf.frag.json"
+      ],
+      "source_count": 5,
+      "entry_count": 17,
+      "conflicts": [
+        {
+          "item_key": "tolerance",
+          "kind": "email"
+        },
+        {
+          "item_key": "layer_count",
+          "kind": "handwritten"
+        },
+        {
+          "item_key": "copper_thickness",
+          "kind": "contradiction"
+        }
+      ],
+      "omissions": [
+        "impedance",
+        "silk_color"
+      ],
+      "overrides": [
+        {
+          "item_key": "surface_finish",
+          "superseded": "ord07_altium.frag.json",
+          "value_raw": "沉金"
+        }
+      ],
+      "conflict_count": 3,
+      "omission_count": 2,
+      "defect_count": 5
+    },
+    {
+      "order_id": "ORD-4621-08",
+      "sources": [
+        "ord08_altium.frag.json",
+        "ord08_cad.frag.json",
+        "ord08_email.frag.json",
+        "ord08_pdf.frag.json"
+      ],
+      "source_count": 4,
+      "entry_count": 18,
+      "conflicts": [
+        {
+          "item_key": "layer_count",
+          "kind": "email"
+        },
+        {
+          "item_key": "board_thickness",
+          "kind": "repeated"
+        }
+      ],
+      "omissions": [
+        "impedance"
+      ],
+      "overrides": [],
+      "conflict_count": 2,
+      "omission_count": 1,
+      "defect_count": 3
+    },
+    {
+      "order_id": "ORD-4621-09",
+      "sources": [
+        "ord09_altium.frag.json",
+        "ord09_cad.frag.json",
+        "ord09_email.frag.json",
+        "ord09_pdf.frag.json"
+      ],
+      "source_count": 4,
+      "entry_count": 20,
+      "conflicts": [
+        {
+          "item_key": "tolerance",
+          "kind": "email"
+        }
+      ],
+      "omissions": [],
+      "overrides": [],
+      "conflict_count": 1,
+      "omission_count": 0,
+      "defect_count": 1
+    },
+    {
+      "order_id": "ORD-4621-10",
+      "sources": [
+        "ord10_altium.frag.json",
+        "ord10_cad.frag.json",
+        "ord10_email.frag.json",
+        "ord10_handwriting.frag.json",
+        "ord10_pdf.frag.json"
+      ],
+      "source_count": 5,
+      "entry_count": 18,
+      "conflicts": [
+        {
+          "item_key": "copper_thickness",
+          "kind": "email"
+        },
+        {
+          "item_key": "solder_mask_color",
+          "kind": "handwritten"
+        }
+      ],
+      "omissions": [
+        "silk_color"
+      ],
+      "overrides": [],
+      "conflict_count": 2,
+      "omission_count": 1,
+      "defect_count": 3
+    },
+    {
+      "order_id": "ORD-4621-11",
+      "sources": [
+        "ord11_altium.frag.json",
+        "ord11_cad.frag.json",
+        "ord11_email.frag.json",
+        "ord11_pdf.frag.json"
+      ],
+      "source_count": 4,
+      "entry_count": 16,
+      "conflicts": [
+        {
+          "item_key": "silk_color",
+          "kind": "email"
+        }
+      ],
+      "omissions": [
+        "copper_thickness",
+        "impedance"
+      ],
+      "overrides": [],
+      "conflict_count": 1,
+      "omission_count": 2,
+      "defect_count": 3
+    },
+    {
+      "order_id": "ORD-4621-12",
+      "sources": [
+        "ord12_altium.frag.json",
+        "ord12_cad.frag.json",
+        "ord12_email.frag.json",
+        "ord12_pdf.frag.json"
+      ],
+      "source_count": 4,
+      "entry_count": 19,
+      "conflicts": [
+        {
+          "item_key": "board_thickness",
+          "kind": "contradiction"
+        },
+        {
+          "item_key": "surface_finish",
+          "kind": "repeated"
+        }
+      ],
+      "omissions": [],
+      "overrides": [],
+      "conflict_count": 2,
+      "omission_count": 0,
+      "defect_count": 2
+    },
+    {
+      "order_id": "ORD-4621-13",
+      "sources": [
+        "ord13_altium.frag.json",
+        "ord13_cad.frag.json",
+        "ord13_email.frag.json",
+        "ord13_pdf.frag.json"
+      ],
+      "source_count": 4,
+      "entry_count": 18,
+      "conflicts": [
+        {
+          "item_key": "material",
+          "kind": "contradiction"
+        }
+      ],
+      "omissions": [
+        "impedance",
+        "solder_mask_color"
+      ],
+      "overrides": [],
+      "conflict_count": 1,
+      "omission_count": 2,
+      "defect_count": 3
+    },
+    {
+      "order_id": "ORD-4621-14",
+      "sources": [
+        "ord14_altium.frag.json",
+        "ord14_cad.frag.json",
+        "ord14_email.frag.json",
+        "ord14_handwriting.frag.json",
+        "ord14_pdf.frag.json"
+      ],
+      "source_count": 5,
+      "entry_count": 18,
+      "conflicts": [
+        {
+          "item_key": "surface_finish",
+          "kind": "email"
+        },
+        {
+          "item_key": "board_thickness",
+          "kind": "handwritten"
+        }
+      ],
+      "omissions": [
+        "impedance"
+      ],
+      "overrides": [],
+      "conflict_count": 2,
+      "omission_count": 1,
+      "defect_count": 3
+    },
+    {
+      "order_id": "ORD-4621-15",
+      "sources": [
+        "ord15_altium.frag.json",
+        "ord15_cad.frag.json",
+        "ord15_email.frag.json",
+        "ord15_pdf.frag.json"
+      ],
+      "source_count": 4,
+      "entry_count": 19,
+      "conflicts": [
+        {
+          "item_key": "layer_count",
+          "kind": "email"
+        }
+      ],
+      "omissions": [],
+      "overrides": [],
+      "conflict_count": 1,
+      "omission_count": 0,
+      "defect_count": 1
+    },
+    {
+      "order_id": "ORD-4621-16",
+      "sources": [
+        "ord16_altium.frag.json",
+        "ord16_cad.frag.json",
+        "ord16_email.frag.json",
+        "ord16_handwriting.frag.json",
+        "ord16_pdf.frag.json"
+      ],
+      "source_count": 5,
+      "entry_count": 18,
+      "conflicts": [
+        {
+          "item_key": "tolerance",
+          "kind": "email"
+        },
+        {
+          "item_key": "silk_color",
+          "kind": "handwritten"
+        }
+      ],
+      "omissions": [
+        "solder_mask_color"
+      ],
+      "overrides": [],
+      "conflict_count": 2,
+      "omission_count": 1,
+      "defect_count": 3
+    },
+    {
+      "order_id": "ORD-4621-17",
+      "sources": [
+        "ord17_altium.frag.json",
+        "ord17_cad.frag.json",
+        "ord17_email.frag.json",
+        "ord17_pdf.frag.json"
+      ],
+      "source_count": 4,
+      "entry_count": 15,
+      "conflicts": [
+        {
+          "item_key": "copper_thickness",
+          "kind": "email"
+        }
+      ],
+      "omissions": [
+        "impedance",
+        "silk_color"
+      ],
+      "overrides": [],
+      "conflict_count": 1,
+      "omission_count": 2,
+      "defect_count": 3
+    },
+    {
+      "order_id": "ORD-4621-18",
+      "sources": [
+        "ord18_altium.frag.json",
+        "ord18_cad.frag.json",
+        "ord18_email.frag.json",
+        "ord18_handwriting.frag.json",
+        "ord18_pdf.frag.json"
+      ],
+      "source_count": 5,
+      "entry_count": 20,
+      "conflicts": [
+        {
+          "item_key": "silk_color",
+          "kind": "email"
+        },
+        {
+          "item_key": "layer_count",
+          "kind": "handwritten"
+        }
+      ],
+      "omissions": [],
+      "overrides": [],
+      "conflict_count": 2,
+      "omission_count": 0,
+      "defect_count": 2
+    },
+    {
+      "order_id": "ORD-4621-19",
+      "sources": [
+        "ord19_altium.frag.json",
+        "ord19_cad.frag.json",
+        "ord19_email.frag.json",
+        "ord19_pdf.frag.json"
+      ],
+      "source_count": 4,
+      "entry_count": 17,
+      "conflicts": [
+        {
+          "item_key": "board_thickness",
+          "kind": "contradiction"
+        }
+      ],
+      "omissions": [
+        "silk_color",
+        "tolerance"
+      ],
+      "overrides": [],
+      "conflict_count": 1,
+      "omission_count": 2,
+      "defect_count": 3
+    },
+    {
+      "order_id": "ORD-4621-20",
+      "sources": [
+        "ord20_altium.frag.json",
+        "ord20_cad.frag.json",
+        "ord20_email.frag.json",
+        "ord20_pdf.frag.json"
+      ],
+      "source_count": 4,
+      "entry_count": 16,
+      "conflicts": [
+        {
+          "item_key": "material",
+          "kind": "contradiction"
+        },
+        {
+          "item_key": "impedance",
+          "kind": "contradiction"
+        }
+      ],
+      "omissions": [
+        "silk_color"
+      ],
+      "overrides": [],
+      "conflict_count": 2,
+      "omission_count": 1,
+      "defect_count": 3
+    }
+  ]
+}

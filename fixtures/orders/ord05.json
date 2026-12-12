@@ -1,0 +1,236 @@
+{
+  "order_id": "ORD-4621-05",
+  "customer": "Acme Circuits",
+  "sources": [
+    {
+      "file": "ord05_altium.frag.json",
+      "kind": "altium"
+    },
+    {
+      "file": "ord05_cad.frag.json",
+      "kind": "cad"
+    },
+    {
+      "file": "ord05_email.frag.json",
+      "kind": "email"
+    },
+    {
+      "file": "ord05_handwriting.frag.json",
+      "kind": "handwritten"
+    },
+    {
+      "file": "ord05_pdf.frag.json",
+      "kind": "pdf"
+    }
+  ],
+  "entries": [
+    {
+      "item_key": "silk_color",
+      "raw_value": "白",
+      "source": {
+        "file": "ord05_pdf.frag.json",
+        "location": "p3 · 技术要求表 第3行",
+        "quote": "字符颜色：白",
+        "source_type": "pdf"
+      }
+    },
+    {
+      "item_key": "impedance",
+      "raw_value": "50 ohm",
+      "source": {
+        "file": "ord05_cad.frag.json",
+        "location": "DWG R12 · 尺寸标注栏",
+        "quote": "阻抗=50 ohm（图纸标注）",
+        "source_type": "cad",
+        "coordinates": "X=34.6mm,Y=47.7mm"
+      }
+    },
+    {
+      "item_key": "board_thickness",
+      "raw_value": "1.6mm",
+      "source": {
+        "file": "ord05_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "板厚: 1.6mm",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "copper_thickness",
+      "raw_value": "1oz",
+      "source": {
+        "file": "ord05_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "铜厚: 1oz",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "material",
+      "raw_value": "高Tg170",
+      "source": {
+        "file": "ord05_pdf.frag.json",
+        "location": "p3 · 技术要求表 第3行",
+        "quote": "板材：高Tg170",
+        "source_type": "pdf"
+      }
+    },
+    {
+      "item_key": "board_thickness",
+      "raw_value": "1.60 mm",
+      "source": {
+        "file": "ord05_pdf.frag.json",
+        "location": "p3 · 技术要求表 第3行",
+        "quote": "板厚：1.60 mm",
+        "source_type": "pdf"
+      }
+    },
+    {
+      "item_key": "impedance",
+      "raw_value": "50Ω",
+      "source": {
+        "file": "ord05_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "阻抗: 50Ω",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "layer_count",
+      "raw_value": "4L",
+      "source": {
+        "file": "ord05_email.frag.json",
+        "location": "第1封 第3段",
+        "quote": "另外层数4L，麻烦确认",
+        "source_type": "email"
+      }
+    },
+    {
+      "item_key": "impedance",
+      "raw_value": "50Ω",
+      "source": {
+        "file": "ord05_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "阻抗: 50Ω",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "layer_count",
+      "raw_value": "Layers: 4",
+      "source": {
+        "file": "ord05_pdf.frag.json",
+        "location": "p3 · 技术要求表 第3行",
+        "quote": "层数：Layers: 4",
+        "source_type": "pdf"
+      }
+    },
+    {
+      "item_key": "copper_thickness",
+      "raw_value": "2oz",
+      "source": {
+        "file": "ord05_email.frag.json",
+        "location": "第1封 第4段",
+        "quote": "铜厚改为2oz，以本邮件为准",
+        "source_type": "email"
+      },
+      "supersedes": [
+        "ord05_altium.frag.json"
+      ],
+      "authority": true
+    },
+    {
+      "item_key": "surface_finish",
+      "raw_value": "HASL",
+      "source": {
+        "file": "ord05_pdf.frag.json",
+        "location": "p3 · 技术要求表 第3行",
+        "quote": "表面处理：HASL",
+        "source_type": "pdf"
+      }
+    },
+    {
+      "item_key": "silk_color",
+      "raw_value": "白色",
+      "source": {
+        "file": "ord05_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "字符颜色: 白色",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "surface_finish",
+      "raw_value": "HASL",
+      "source": {
+        "file": "ord05_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "表面处理: HASL",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "layer_count",
+      "raw_value": "4L",
+      "source": {
+        "file": "ord05_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "层数: 4L",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "impedance",
+      "raw_value": "100 ohm",
+      "source": {
+        "file": "ord05_handwriting.frag.json",
+        "location": "DWG R12 · 手写批注（右下角）",
+        "quote": "阻抗 改为 100 ohm（手写）",
+        "source_type": "handwritten",
+        "coordinates": "X=17.1mm,Y=46.5mm"
+      }
+    },
+    {
+      "item_key": "surface_finish",
+      "raw_value": "沉金",
+      "source": {
+        "file": "ord05_cad.frag.json",
+        "location": "DWG R12 · 尺寸标注栏",
+        "quote": "表面处理=沉金（图纸标注）",
+        "source_type": "cad",
+        "coordinates": "X=30.9mm,Y=25.6mm"
+      }
+    },
+    {
+      "item_key": "surface_finish",
+      "raw_value": "HASL",
+      "source": {
+        "file": "ord05_cad.frag.json",
+        "location": "DWG R12 · 尺寸标注栏",
+        "quote": "表面处理=HASL（图纸标注）",
+        "source_type": "cad",
+        "coordinates": "X=3.0mm,Y=44.3mm"
+      }
+    },
+    {
+      "item_key": "material",
+      "raw_value": "FR-4",
+      "source": {
+        "file": "ord05_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "板材: FR-4",
+        "source_type": "altium"
+      }
+    },
+    {
+      "item_key": "acceptance_standard",
+      "raw_value": "IPC-A-600 Class 2",
+      "source": {
+        "file": "ord05_altium.frag.json",
+        "location": "Board Options / Layer Stack Manager",
+        "quote": "验收标准: IPC-A-600 Class 2",
+        "source_type": "altium"
+      }
+    }
+  ]
+}
